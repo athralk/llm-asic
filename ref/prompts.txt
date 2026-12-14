@@ -1,0 +1,16 @@
+Once upon a time
+The capital of France is
+In 1969, the first humans landed on
+Photosynthesis is the process by which plants
+def fibonacci(n):
+The three primary colors are
+Here is a list of healthy breakfast ideas:
+The quick brown fox jumps over the lazy dog. This sentence is famous because
+Water boils at 100 degrees Celsius, but at high altitudes
+To make a cup of tea, first you
+The theory of relativity, developed by Albert Einstein,
+Machine learning is a field of computer science that
+Dear Sir or Madam, I am writing to
+The largest planet in our solar system is
+A good night's sleep is important because
+In the year 2050, cities will
